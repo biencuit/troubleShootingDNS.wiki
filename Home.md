@@ -5,11 +5,6 @@
 
 ## 1. Bug Report
 
-Un bug report permet à l'utilisateur de documenter un problème afin que ceux qui s'occuperont de le résoudre disposent de suffisamment d'informations pour pouvoir reproduire le bug dans leur propre environnement de test.  
-
-
-Il doit donc contenir les informations suivantes : 
-
 - Infrastructure simulée sous GNS3 
 - OS : Ubuntu 20.04
 - Les circonstances dans lesquelles le bug s'est produit : mauvaise configurations.
