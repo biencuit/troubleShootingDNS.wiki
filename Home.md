@@ -17,9 +17,11 @@ Il doit donc contenir les informations suivantes :
 
 ## 2. Collecte des symptômes
 
+<img width="863" height="600" alt="Capture d&#39;écran 2025-12-01 085231" src="https://github.com/user-attachments/assets/c53494fb-319b-4a53-9e51-276dac9ef8c3" />
 
+### Liste des o
 
-### Liste des outils :
+utils :
 
 -ping 
 -ps -A
@@ -27,10 +29,17 @@ Il doit donc contenir les informations suivantes :
 
 ## 3. Identification et description du problème 
 
-<img width="863" height="600" alt="Capture d&#39;écran 2025-12-01 085231" src="https://github.com/user-attachments/assets/1d20ae3d-f572-4b35-beb4-2f758955abef" />
+<img width="810" height="389" alt="Capture d&#39;écran 2025-12-01 085735" src="https://github.com/user-attachments/assets/ed385533-312d-4702-84a2-4e31f86772e4" />
+<img width="815" height="534" alt="Capture d&#39;écran 2025-12-01 085826" src="https://github.com/user-attachments/assets/7c9fa754-934f-4eaf-89a6-e96976008579" />
+
+<img width="447" height="729" alt="Capture d&#39;écran 2025-12-01 090439" src="https://github.com/user-attachments/assets/dd4017da-4c21-4596-8e43-8c7a9c04d0cb" />
 
 ## 4. Proposition de solution 
 
 Pour le dhcp, il fallait supprimer /enter.
 Pour le résolver, il fallait rajouter forward only; dans les deux zones.
 Pour le SOA, il fallait supprimer allow-recursion none et ajouter le résolver dans listen on 
+
+<img width="1034" height="883" alt="Capture d&#39;écran 2025-12
+<img width="953" height="818" alt="Capture d&#39;écran 2025-12-01 090952" src="https://github.com/user-attachments/assets/d6a3c8fd-656a-4409-bbe7-a8ea80cf7272" />
+-01 090840" src="https://github.com/user-attachments/assets/344eb5e3-4f1e-457c-8f07-e0557a4a6c3e" />
