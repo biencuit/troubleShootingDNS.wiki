@@ -19,7 +19,7 @@ Il doit donc contenir les informations suivantes :
 
 <img width="863" height="600" alt="Capture d&#39;écran 2025-12-01 085231" src="https://github.com/user-attachments/assets/c53494fb-319b-4a53-9e51-276dac9ef8c3" />
 
-### Liste des o
+### Liste des outils
 
 utils :
 
